@@ -3,11 +3,13 @@ Falar que foi realizado algumas reuniões para entendimento do funcionamento do 
 
 ***
 
-# ANÁLISE E MODELAGEM (PERSONAS, BPM e CASOS USO)
+# ANÁLISE E MODELAGEM
 ## Personas
 ## BPM
 ## Casos de Uso
 
 
 
-* Maiores Dores
+***
+
+# Maiores Dores
