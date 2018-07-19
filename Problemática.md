@@ -11,9 +11,9 @@ Idade: 32
 (RESPONSÁVEL)
 
 ###  O que pensa e sente?
-- "Pouco satisfeito com os horários de frequência do Psicopedagogo"
-- "No geral satisfeito com o atendimento"
-- "Deseja ambiente maior"   
+-"Pouco satisfeito com os horários de frequência do Psicopedagogo"
+-"No geral satisfeito com o atendimento"
+-"Deseja ambiente maior"   
 ###  O que ouve?
 -"Necessidade de computadores"
 Mãe -"Queria ter mais atendimento semanal"
