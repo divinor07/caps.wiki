@@ -18,6 +18,7 @@ Idade: 28
 FERNANDO -"Pouco satisfeito com os horários de frequência do Psicopedagogo"
 FERNANDO -"No geral satisfeito com o atendimento"
 FERNANDO -"Deseja ambiente maior"   
+
 AMANDA -"Não está satisfeita com a organização das fichas, relatórios e histórico de pacientes"
 AMANDA -"A dificuldade de encontrar pacientes marcados para suas consultas"
 AMANDA -"Gerar relatórios e outros preenchimentos de fichas a mão"
@@ -29,6 +30,7 @@ FERNANDO -"Dificuldade com deslocamento de pessoas da zona rural"
 FERNANDO -"Atraso no atendimento por falta de comunicação"
 FERNANDO -"Os profissionais são unidos"
 FERNANDO - "Deseja ambiente maior" 
+
 AMANDA -"Insatisfação na comunicação do órgão com os responsáveis"
 AMANDA -"Dificuldade em achar pacientes cadastrados.. seus horários, dias, profissional e formas de atendimento"
 AMANDA -"Grande acumulo de papel levando a desorganização de consultas e pacientes"
@@ -40,11 +42,13 @@ AMANDA -"Trabalha em vários orgãos"
 ###  Quais são as dores?
 FERNANDO -"Comunicação na alteração dos horários"
 FERNANDO -"Deslocamento trabalho ate caps"
+
 AMANDA -"Muitas vezes falta tempo para perder com essa desorganização"
 AMANDA -"Sobrecarregada por essa desorganização e quantidade de papelada"
 ###  Quais são as necessidades?
 FERNANDO -"Poderia melhorar o sistema de assinaturas"(2 Vezes)
 FERNANDO -"Comunicar de alteração do horário atendimento" 
+
 AMANDA -"Praticidade na busca por consultas de pacientes cadastrados.. seus horários, dias, profissional e formas de atendimento, especialmente os que lhes desrespeito"
 AMANDA -"Economizar tempo nas burocracias de preencher relatórios, fichas, assinaturas etc"
 
