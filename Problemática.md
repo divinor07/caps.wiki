@@ -37,6 +37,7 @@ AMANDA -"Grande acumulo de papel levando a desorganização de consultas e pacie
 ###  O que fala e faz?
 FERNANDO -"Trabalha no IFPI"
 FERNANDO -"Longe do Caps"
+
 AMANDA -"Psicologa"
 AMANDA -"Trabalha em vários orgãos"
 ###  Quais são as dores?
