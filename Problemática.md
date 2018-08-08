@@ -56,7 +56,7 @@ AMANDA -"Economizar tempo nas burocracias de preencher relatórios, fichas, assi
 
 ## BPM
 ## Casos de Uso
-
+![](https://e.edim.co/53255967/caps.jpg?&Expires=1533853390&Signature=NBvKGmtlbvlmXeHEhOfQsZdOHZzkUqfIlyMJRdqpPr87e4zvkg-K2hHPMayif9ckrb0i~A6JLsczh9aGj1TTv6f4f0gWSVaKwA~lseo5W3ab-VZciIWvhOiSWkecihyBhxQst-kBVgz9hVmK26UYAaIgR7jmNgZEfz7sn4O~Ue3b89t7K9BpPpMEWCpeNSxFWxATZuqGO2O6fiGPAt4s7Qa7BT4mX6w1emBAZXIfz6lRSwhICVmYnWhgYqpV-LKiqgmP8BIUCaTDRvemKN-a0Tx5Ad22WZJRemyBRRNDAl99j8nKjnW0bZzJCdReTmC6MigMkjbgD-03mjpmniMjKQ__&Key-Pair-Id=APKAJMSU6JYPN6FG5PBQ)
 
 
 ***
