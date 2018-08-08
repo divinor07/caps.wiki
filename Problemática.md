@@ -10,27 +10,43 @@ Nome: Fernando
 Idade: 32
 (RESPONSÁVEL)
 
+Nome: Amanda 
+Idade: 28
+(FUNCIONÁRIO)
+
 ###  O que pensa e sente?
--"Pouco satisfeito com os horários de frequência do Psicopedagogo"
--"No geral satisfeito com o atendimento"
--"Deseja ambiente maior"   
+FERNANDO -"Pouco satisfeito com os horários de frequência do Psicopedagogo"
+FERNANDO -"No geral satisfeito com o atendimento"
+FERNANDO -"Deseja ambiente maior"   
+AMANDA -"Não está satisfeita com a organização das fichas, relatórios e histórico de pacientes"
+AMANDA -"A dificuldade de encontrar pacientes marcados para suas consultas"
+AMANDA -"Gerar relatórios e outros preenchimentos de fichas a mão"
 ###  O que ouve?
--"Necessidade de computadores"
-Mãe -"Queria ter mais atendimento semanal"
+FERNANDO -"Necessidade de computadores"
+FERNANDO (uma Mãe) -"Queria ter mais atendimento semanal"
 ###  O que vê?
--"Dificuldade com deslocamento de pessoas da zona rural"
--"Atraso no atendimento por falta de comunicação"
--"Os profissionais são unidos"
-- "Deseja ambiente maior" 
+FERNANDO -"Dificuldade com deslocamento de pessoas da zona rural"
+FERNANDO -"Atraso no atendimento por falta de comunicação"
+FERNANDO -"Os profissionais são unidos"
+FERNANDO - "Deseja ambiente maior" 
+AMANDA -"Insatisfação na comunicação do órgão com os responsáveis"
+AMANDA -"Dificuldade em achar pacientes cadastrados.. seus horários, dias, profissional e formas de atendimento"
+AMANDA -"Grande acumulo de papel levando a desorganização de consultas e pacientes"
 ###  O que fala e faz?
--"Trabalha no IFPI"
--"Longe do Caps"
+FERNANDO -"Trabalha no IFPI"
+FERNANDO -"Longe do Caps"
+AMANDA -"Psicologa"
+AMANDA -"Trabalha em vários orgãos"
 ###  Quais são as dores?
--"Comunicação na alteração dos horários"
--"Deslocamento trabalho ate caps"
+FERNANDO -"Comunicação na alteração dos horários"
+FERNANDO -"Deslocamento trabalho ate caps"
+AMANDA -"Muitas vezes falta tempo para perder com essa desorganização"
+AMANDA -"Sobrecarregada por essa desorganização e quantidade de papelada"
 ###  Quais são as necessidades?
--"Poderia melhorar o sistema de assinaturas"(2 Vezes)
--"Comunicar de alteração do horario atendimento" 
+FERNANDO -"Poderia melhorar o sistema de assinaturas"(2 Vezes)
+FERNANDO -"Comunicar de alteração do horário atendimento" 
+AMANDA -"Praticidade na busca por consultas de pacientes cadastrados.. seus horários, dias, profissional e formas de atendimento, especialmente os que lhes desrespeito"
+AMANDA -"Economizar tempo nas burocracias de preencher relatórios, fichas, assinaturas etc"
 
 
 ## BPM
